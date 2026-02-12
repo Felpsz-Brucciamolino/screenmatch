@@ -1,4 +1,4 @@
-package service;
+package br.com.alura.Screenmatch.service;
 
 import java.lang.reflect.GenericArrayType;
 

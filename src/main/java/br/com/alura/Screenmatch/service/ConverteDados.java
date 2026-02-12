@@ -1,6 +1,5 @@
-package service;
+package br.com.alura.Screenmatch.service;
 
-import model.DadosSerie;
 import tools.jackson.databind.ObjectMapper;
 import tools.jackson.core.JacksonException;
 

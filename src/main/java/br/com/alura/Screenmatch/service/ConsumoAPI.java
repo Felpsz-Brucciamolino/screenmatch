@@ -1,4 +1,4 @@
-package service;
+package br.com.alura.Screenmatch.service;
 
 import java.io.IOException;
 import java.net.URI;
