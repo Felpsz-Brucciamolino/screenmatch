@@ -1,7 +1,7 @@
-package br.com.alura.Screenmatch.service;
+package br.com.alura.screenmatch.service;
 
-import tools.jackson.databind.ObjectMapper;
-import tools.jackson.core.JacksonException;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.core.JacksonException;
 
 public class ConverteDados implements IConverteDados{
     private ObjectMapper mapper = new ObjectMapper();
